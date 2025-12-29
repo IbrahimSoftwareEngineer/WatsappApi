@@ -1,0 +1,65 @@
+{
+  "groups": [
+    {
+      "name": "application",
+      "type": "com.aps.config.ApplicationProperties",
+      "sourceType": "com.aps.config.ApplicationProperties"
+    },
+    {
+      "name": "application.liquibase",
+      "type": "com.aps.config.ApplicationProperties$Liquibase",
+      "sourceType": "com.aps.config.ApplicationProperties",
+      "sourceMethod": "public com.aps.config.ApplicationProperties.Liquibase getLiquibase() "
+    },
+    {
+      "name": "whatsapp",
+      "type": "com.aps.config.WhatsAppConfig",
+      "sourceType": "com.aps.config.WhatsAppConfig"
+    },
+    {
+      "name": "whatsapp.api",
+      "type": "com.aps.config.WhatsAppConfig$Api",
+      "sourceType": "com.aps.config.WhatsAppConfig",
+      "sourceMethod": "public com.aps.config.WhatsAppConfig.Api getApi() "
+    },
+    {
+      "name": "whatsapp.webhook",
+      "type": "com.aps.config.WhatsAppConfig$Webhook",
+      "sourceType": "com.aps.config.WhatsAppConfig",
+      "sourceMethod": "public com.aps.config.WhatsAppConfig.Webhook getWebhook() "
+    }
+  ],
+  "properties": [
+    {
+      "name": "application.liquibase.async-start",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.aps.config.ApplicationProperties$Liquibase"
+    },
+    {
+      "name": "whatsapp.api.base-url",
+      "type": "java.lang.String",
+      "sourceType": "com.aps.config.WhatsAppConfig$Api"
+    },
+    {
+      "name": "whatsapp.api.token",
+      "type": "java.lang.String",
+      "sourceType": "com.aps.config.WhatsAppConfig$Api"
+    },
+    {
+      "name": "whatsapp.delivery-group-id",
+      "type": "java.lang.String",
+      "sourceType": "com.aps.config.WhatsAppConfig"
+    },
+    {
+      "name": "whatsapp.phone-number-id",
+      "type": "java.lang.String",
+      "sourceType": "com.aps.config.WhatsAppConfig"
+    },
+    {
+      "name": "whatsapp.webhook.verify-token",
+      "type": "java.lang.String",
+      "sourceType": "com.aps.config.WhatsAppConfig$Webhook"
+    }
+  ],
+  "hints": []
+}

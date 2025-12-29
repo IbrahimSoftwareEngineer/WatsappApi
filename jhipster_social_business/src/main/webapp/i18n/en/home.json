@@ -1,0 +1,23 @@
+{
+  "home": {
+    "title": "Welcome, Product Services!",
+    "titleSuffix": " (Whatsapp Product Service)",
+    "subtitle": "This is your product homepage",
+    "logged": {
+      "message": "You are logged in as user \"{{username}}\"."
+    },
+    "signin": {
+      "prefix": "If you want to ",
+      "link": "sign in",
+      "suffix": ", use your registered account."
+    },
+    "question": "If you have any question contact dev:",
+    "link": {
+      "contact": "Contact Dev",
+      "devsite": "Visit Developer Site",
+      "ticket": "Create a Issue Ticket"
+    },
+    "like": "If you like our Work, don't forget to give us a star on",
+    "github": "GitHub"
+  }
+}
